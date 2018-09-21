@@ -1,11 +1,11 @@
 # Names
 
 ## Identifiers
-- Class and structure name: PascalCase
-- Member: CamelCase
-- Constant: ALL\_CAPS
-- Global variables and functions: snake\_case
-- Namespaces: snake\_case
+- Class and structure name: `PascalCase`
+- Member: `CamelCase`
+- Constant: `ALL_CAPS`
+- Global variables and functions: `snake_case`
+- Namespaces: `snake_case`
 
 ## File Extensions
 - C++ source files: `.cpp`
@@ -20,9 +20,19 @@ Use 4 spaces as indentation.
 A general example of code layout:
 
 ```
-struct Cable : Base {
+struct Cable {
     int x;
     // ...
+};
+
+class Dog : Animal {
+    public:
+        int boo;
+        // ...
+    protected:
+        // ...
+    private:
+        // ...
 };
 
 double foo(int x) {
@@ -62,7 +72,7 @@ Each independent comment should start with a space and a capitalised word.
 When one comment requires more than one line, indent the next line one extra level while keeping the `//` at the same level:
 
 ```
-// This is a multiline comment with
+// This is a multiline comment with the
 //  second line properly indented.
 ```
 
@@ -100,8 +110,8 @@ Forward declaration should be used when possible to simplify build.
 All identifiers must be declared in appropriately named namespaces.
 This makes sure there are no conflicts with other libraries.
 
-## Compiler Macros
-Avoid compiler macros if at all possible, using instead appropriate constant expressions.
+## Preprocessor Macros
+Avoid preprocessor macros if at all possible, using instead appropriate constant expressions.
 
 ## Variable Scope
 Variables should be declared as close to their first use as possible and in as deep a scope as possible.
@@ -146,7 +156,7 @@ Header files should be included before any other code to improve readability.
 This also minimizes the effect of context on the code.
 
 # Anything Else
-For anything not stated above, the inclination is to go by the [CppCoreGuidelines][1]
+For anything not stated above, the inclination is to go with precedent in the project or the [CppCoreGuidelines][1].
 
 # Sources
 - [lefticus' C++ Coding Standards](https://gist.github.com/lefticus/10191322)
