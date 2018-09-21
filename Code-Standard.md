@@ -1,22 +1,18 @@
-# Names
+## Names
 
-## Identifiers
+### Identifiers
 - Class and structure name: `PascalCase`
 - Member: `CamelCase`
 - Constant: `ALL_CAPS`
 - Global variables and functions: `snake_case`
 - Namespaces: `snake_case`
 
-## File Extensions
+### File Extensions
 - C++ source files: `.cpp`
 - C++ header files: `.h`
 
-# Layout
-
-## Indentation
+## Layout
 Use 4 spaces as indentation.
-
-# Code
 A general example of code layout:
 
 ```
@@ -66,7 +62,7 @@ double foo(int x) {
 }
 ```
 
-## Comments
+### Comments
 Comment blocks should use `// `, not `/* */`.
 Each independent comment should start with a space and a capitalised word.
 When one comment requires more than one line, indent the next line one extra level while keeping the `//` at the same level:
@@ -76,7 +72,7 @@ When one comment requires more than one line, indent the next line one extra lev
 //  second line properly indented.
 ```
 
-## Documentation
+### Documentation
 Anything that is not entirely trivial must include documentation.
 This includes:
 
@@ -86,55 +82,55 @@ This includes:
 - classes and structures including their members,
 - global variables and functions.
 
-## Line Length
+### Line Length
 Lines should be kept within 120 characters, including comments.
 
-# Other Standards
+## Other Standards
 
-## Use `nullptr`
+### Use `nullptr`
 Use the C++11 special type `nullptr` instead of `0` or `NULL` when indicating a null pointer.
 
-## Never Use `using` in a Header File
+### Never Use `using` in a Header File
 This causes the namespace you are `using` to be pulled into the namespace of the header file.
 
-## Include Guards
+### Include Guards
 Every header file must contain a distinctly named guard to prevent including the same header multiple times.
 
-## Member Variable Initialisation
+### Member Variable Initialisation
 Member variables should be initialised using the constructor's member initialiser list, as opposed to the constructor body.
 
-## Forward Declaration
+### Forward Declaration
 Forward declaration should be used when possible to simplify build.
 
-## Namespaces
+### Namespaces
 All identifiers must be declared in appropriately named namespaces.
 This makes sure there are no conflicts with other libraries.
 
-## Preprocessor Macros
+### Preprocessor Macros
 Avoid preprocessor macros if at all possible, using instead appropriate constant expressions.
 
-## Variable Scope
+### Variable Scope
 Variables should be declared as close to their first use as possible and in as deep a scope as possible.
 This helps decrease the memory used and helps compiler optimisation.
 
-## Exceptions
+### Exceptions
 Exceptions should be used to indicate errors, not return values.
 
-## Minimise Raw Memory Access
+### Minimise Raw Memory Access
 Raw memory access, allocation and deallocation is prone to errors and often results in errors and leaks.
 C++11 has tools to avoid this, and they should be used whenever possible.
 
-## Minimise Global Data
+### Minimise Global Data
 Global data can lead to unintended side-effects, so avoid it unless there is a particular reason to use it.
 
-## Use `const` Where Possible
+### Use `const` Where Possible
 The `const` keyword lets the compiler optimise better and prevents it from unnecessarily copying data.
 
-## Prefer Stack to Heap
+### Prefer Stack to Heap
 Keeping data on the stack makes memory management much easier.
 Heap should be used only when the data will be needed outside of the function.
 
-## Non-Inline Object or Function Definitions in Header Files
+### Non-Inline Object or Function Definitions in Header Files
 These are not allowed, as they could lead to linkage errors (one-definition rule) when including the header file into multiple files.
 
 ```
@@ -151,14 +147,14 @@ namespace Foo {
 }
 ```
 
-## Include Header Files Before Any Other Code
+### Include Header Files Before Any Other Code
 Header files should be included before any other code to improve readability.
 This also minimizes the effect of context on the code.
 
-# Anything Else
+## Anything Else
 For anything not stated above, the inclination is to go with precedent in the project or the [CppCoreGuidelines][1].
 
-# Sources
+## Sources
 - [lefticus' C++ Coding Standards](https://gist.github.com/lefticus/10191322)
 - [CppCoreGuidelines][1]
 
