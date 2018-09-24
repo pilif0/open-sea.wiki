@@ -1,10 +1,8 @@
 ## Names
 
 ### Identifiers
-- Class and structure name: `PascalCase`
-- Member: `CamelCase`
-- Constant: `ALL_CAPS`
-- Global variables and functions: `snake_case`
+- Class and structure names: `PascalCase`
+- Variables and functions: `snake_case`
 - Namespaces: `snake_case`
 
 ### File Extensions
