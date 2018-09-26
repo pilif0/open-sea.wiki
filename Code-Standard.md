@@ -4,6 +4,7 @@
 - Class and structure names: `PascalCase`
 - Variables and functions: `snake_case`
 - Namespaces: `snake_case`
+- Enumerations: `snake_case`
 
 ### File Extensions
 - C++ source files: `.cpp`
