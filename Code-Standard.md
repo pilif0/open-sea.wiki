@@ -96,7 +96,8 @@ This causes the namespace you are `using` to be pulled into the namespace of the
 Every header file must contain a distinctly named guard to prevent including the same header multiple times.
 
 ### Member Variable Initialisation
-Member variables should be initialised using the constructor's member initialiser list, as opposed to the constructor body.
+Member variables should be initialised using the constructor's _member initializer list_, as opposed to the constructor body.
+If the value is constant and not dependent on a constructor argument, the _default member initializer_ should be used (i.e. initialisation in the class body).
 
 ### Forward Declaration
 Forward declaration should be used when possible to simplify build.
