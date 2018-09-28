@@ -109,8 +109,8 @@ This makes sure there are no conflicts with other libraries.
 ### Preprocessor Macros
 Avoid preprocessor macros if at all possible, using instead appropriate constant expressions.
 
-### Variable Scope
-Variables should be declared as close to their first use as possible and in as deep a scope as possible.
+### Local Variable Scope
+Local variables should be declared as close to their first use as possible and in as deep a scope as possible.
 This helps decrease the memory used and helps compiler optimisation.
 
 ### Exceptions
