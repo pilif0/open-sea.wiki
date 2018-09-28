@@ -151,6 +151,18 @@ namespace Foo {
 Header files should be included before any other code to improve readability.
 This also minimizes the effect of context on the code.
 
+### Smart Pointer Creation
+Smart pointers (`shared_ptr`, `unique_ptr`) should be created with the corresponding `make_***` function, not the constructor with `new`.
+Same for `reset`  calls with `new`.
+
+```
+// Wrong
+auto my_ptr = std::shared_ptr<MyPair>(new MyPair(1, 2));
+
+// Correct
+auto my_ptr = std::make_shared<MyPair>(1, 2);
+```
+
 ## Anything Else
 For anything not stated above, the inclination is to go with precedent in the project or the [CppCoreGuidelines][1].
 
