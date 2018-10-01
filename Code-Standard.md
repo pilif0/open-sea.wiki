@@ -163,6 +163,9 @@ auto my_ptr = std::shared_ptr<MyPair>(new MyPair(1, 2));
 auto my_ptr = std::make_shared<MyPair>(1, 2);
 ```
 
+## Single-argument Constructors
+Constructors callable with a single argument should be marked explicit, to prevent unintentional implicit conversions.
+
 ## Anything Else
 For anything not stated above, the inclination is to go with precedent in the project or the [CppCoreGuidelines][1].
 
