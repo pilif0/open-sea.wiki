@@ -128,7 +128,7 @@ The `const` keyword lets the compiler optimise better and prevents it from unnec
 
 ### Prefer Stack to Heap
 Keeping data on the stack makes memory management much easier.
-Heap should be used only when the data will be needed outside of the function.
+Heap should be used only when there is a concrete reason for it (for example when the data will be needed outside of the function).
 
 ### Non-Inline Object or Function Definitions in Header Files
 These are not allowed, as they could lead to linkage errors (one-definition rule) when including the header file into multiple files.
