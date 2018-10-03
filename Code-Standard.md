@@ -166,6 +166,10 @@ auto my_ptr = std::make_shared<MyPair>(1, 2);
 ## Single-argument Constructors
 Constructors callable with a single argument should be marked explicit, to prevent unintentional implicit conversions.
 
+## Unused and Unnamed Parameters
+Any unused parameters should have their name commented out.
+Do not remove the name fully, as this would make it less clear what the parameter is and make potential later usage harder and less consistent.
+
 ## Anything Else
 For anything not stated above, the inclination is to go with precedent in the project or the [CppCoreGuidelines][1].
 
